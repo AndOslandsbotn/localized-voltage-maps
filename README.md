@@ -1,8 +1,22 @@
 # Localized Voltage Maps
 
-Implementation of the algorithm described in `Structure_from_Voltage.pdf`
-(included in this repo). A Python proof of concept lives in `python/`; a
-C++ port is being built alongside it in `cpp/`.
+Localized Voltage Maps (LVM) is the algorithm of the paper *Structure from Voltage* by Yoav Freund, Andreas Oslandsbotn,
+Robi Bhattacharjee, Alexander Cloninger and Avighna Kukreja ([earlier version on arXiv](https://arxiv.org/abs/2203.00063)).
+It makes maps of large datasets, and zooms into any region without starting over.
+
+## Interactive demo
+
+**[Try the demo in your browser](https://andreas.oslandsbotn.com/projects/embedding-zoom/)**
+
+Draw a digit, and LVM and UMAP find its place among 50,000 others. Zoom in, and LVM opens a map of that region.
+
+[![Animation: a 3 is drawn, and its place appears on the maps of LVM and UMAP. Then both maps zoom in. LVM opens a more detailed map of the region, and UMAP's map gets larger.](docs/pictures/demo.gif)](https://andreas.oslandsbotn.com/projects/embedding-zoom/)
+
+The demo also compares the two in speed, memory and mistakes.
+
+## The code
+
+A Python proof of concept lives in `python/`; a C++ port is being built alongside it in `cpp/`.
 
 ## Layout
 
