@@ -81,3 +81,7 @@ cd cpp
 cmake --preset default
 cmake --build build
 ```
+
+## Licence
+
+The code is under the [MIT licence](LICENSE), except `cuda-keyring_1.1-1_all.deb`, which is NVIDIA's.
